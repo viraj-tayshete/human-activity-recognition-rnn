@@ -1,0 +1,31 @@
+# Virtual Environment
+notebooks/venv/
+venv/
+.venv/
+env/
+.env/
+
+# Python Cache
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# Data (exclude large datasets)
+data/UCI HAR Dataset/
+data/__MACOSX/
+
+# Models (optional but recommended to exclude heavy checkpoints/models)
+models/best_lstm_model.keras
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Office / Word temp files
+~$*.docx
+~$*.doc
